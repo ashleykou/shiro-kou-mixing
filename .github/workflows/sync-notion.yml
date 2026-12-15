@@ -1,0 +1,37 @@
+name: Sync from Notion
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 每天台灣時間清晨 04:00 (UTC 20:00) 自動同步一次 Notion 更新
+    - cron: "0 20 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Sync Notion pages, covers, and audio/MV links
+        env:
+          NOTION_API_KEY: ${{ secrets.NOTION_API_KEY }}
+        run: python3 scripts/sync_notion.py
+
+      - name: Commit updated data and covers
+        run: |
+          git config user.name "Notion Sync Bot"
+          git config user.email "actions@github.com"
+          git add public/data/site-data.json public/assets/media data/media-cache.json data/album-tracklists-cache.json data/enrichment-report.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: sync latest content from Notion"
+            git push
+          else
+            echo "No changes from Notion."
+          fi

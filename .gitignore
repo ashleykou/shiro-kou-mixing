@@ -1,0 +1,6 @@
+.env.local
+.DS_Store
+scripts/__pycache__/
+data/raw/
+data/parsed-notion.json
+*.pyc
