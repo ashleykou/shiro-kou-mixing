@@ -2,23 +2,16 @@
   "totalReleases": 323,
   "releasesWithCover": 321,
   "failedNotionImages": [],
-  "totalTracks": 844,
-  "tracksWithItunesPreview": 52,
-  "tracksWithYoutubeMV": 649,
-  "tracksPlayableTotal": 773,
+  "totalTracks": 828,
+  "tracksWithItunesPreview": 79,
+  "tracksWithYoutubeMV": 666,
+  "tracksPlayableTotal": 801,
   "fullAlbumRepresentativePreviews": 18,
   "unmatchedTracks": [
     {
       "id": "rel-004-t2",
       "artist": "李沛瑋",
       "title": "默默",
-      "release": "親愛的陌生人",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-004-t7",
-      "artist": "李沛瑋",
-      "title": "心花漾",
       "release": "親愛的陌生人",
       "category": "唱片混音"
     },
@@ -30,122 +23,10 @@
       "category": "唱片混音"
     },
     {
-      "id": "rel-056-t2",
-      "artist": "法蘭",
-      "title": "滴水的推理書屋",
-      "release": "我永遠都不夠好",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-063-t1",
-      "artist": "陳柏州（Q 毛老師）",
-      "title": "Morning Star",
-      "release": "My Sketch Book",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-063-t2",
-      "artist": "陳柏州（Q 毛老師）",
-      "title": "飛行學校",
-      "release": "My Sketch Book",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-063-t3",
-      "artist": "陳柏州（Q 毛老師）",
-      "title": "Legacy",
-      "release": "My Sketch Book",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-063-t4",
-      "artist": "陳柏州（Q 毛老師）",
-      "title": "噴噴進行曲",
-      "release": "My Sketch Book",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-063-t5",
-      "artist": "陳柏州（Q 毛老師）",
-      "title": "Karma",
-      "release": "My Sketch Book",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-084-t1",
-      "artist": "老王樂隊",
-      "title": "你啊你啊",
-      "release": "你啊你啊",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-088-t3",
-      "artist": "野東西",
-      "title": "我給妳滿滿的 to ko na mimina itorojimo",
-      "release": "溯 UNDO",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-088-t4",
-      "artist": "野東西",
-      "title": "我知道我要什麼 ko ka tangan o ko vazey",
-      "release": "溯 UNDO",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-088-t5",
-      "artist": "野東西",
-      "title": "上帝 si ya ma ta do to",
-      "release": "溯 UNDO",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-088-t7",
-      "artist": "野東西",
-      "title": "好了啦 chanam",
-      "release": "溯 UNDO",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-098-t1",
-      "artist": "彭佳慧",
-      "title": "ㄧ家伙仔",
-      "release": "ㄧ家伙仔",
-      "category": "唱片混音"
-    },
-    {
       "id": "rel-104-t1",
       "artist": "LYN 宣伶",
       "title": "愛無止盡",
       "release": "《愛無止盡》鋼琴演奏/創作專輯 4CD 全曲目",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-106-t1",
-      "artist": "品冠",
-      "title": "愈愛愈配",
-      "release": "愈愛愈配",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-117-t2",
-      "artist": "柯有倫",
-      "title": "喂",
-      "release": "江湖不安",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-118-t3",
-      "artist": "南拳媽媽",
-      "title": "孤單遊戲",
-      "release": "東山再起",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-122-t1",
-      "artist": "李岳",
-      "title": "沒有人可以叫你寶貝",
-      "release": "沒有人可以叫你寶貝",
       "category": "唱片混音"
     },
     {
@@ -205,27 +86,6 @@
       "category": "唱片混音"
     },
     {
-      "id": "rel-128-t2",
-      "artist": "大事件",
-      "title": "放了原諒",
-      "release": "傀儡謠",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-128-t3",
-      "artist": "大事件",
-      "title": "癮",
-      "release": "傀儡謠",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-128-t5",
-      "artist": "大事件",
-      "title": "1%的可能性",
-      "release": "傀儡謠",
-      "category": "唱片混音"
-    },
-    {
       "id": "rel-134-t2",
       "artist": "潮間帶",
       "title": "媽媽說",
@@ -275,13 +135,6 @@
       "category": "唱片混音"
     },
     {
-      "id": "rel-145-t1",
-      "artist": "時代少年團 嚴浩翔 馬嘉祺",
-      "title": "若想念飛行",
-      "release": "若想念飛行",
-      "category": "唱片混音"
-    },
-    {
       "id": "rel-157-t1",
       "artist": "煙霧彈樂團",
       "title": "叫",
@@ -289,87 +142,10 @@
       "category": "唱片混音"
     },
     {
-      "id": "rel-162-t3",
-      "artist": "LonelyElmo",
-      "title": "It’s about time",
-      "release": "Who the hell is this guy",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-166-t1",
-      "artist": "徐小花",
-      "title": "告白宅宅",
-      "release": "告白宅宅",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-167-t5",
-      "artist": "化學𤠣子",
-      "title": "叄拾堂",
-      "release": "零意識",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-167-t6",
-      "artist": "化學𤠣子",
-      "title": "我在未來等你",
-      "release": "零意識",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-168-t1",
-      "artist": "任中強",
-      "title": "一念",
-      "release": "一念",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-168-t2",
-      "artist": "任中強",
-      "title": "覺",
-      "release": "一念",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-168-t3",
-      "artist": "任中強",
-      "title": "日復一日",
-      "release": "一念",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-168-t4",
-      "artist": "任中強",
-      "title": "神聖之光",
-      "release": "一念",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-169-t2",
-      "artist": "Dears 安婕希 小安",
-      "title": "半熟少年",
-      "release": "那天",
-      "category": "唱片混音"
-    },
-    {
       "id": "rel-170-t1",
       "artist": "王凱琪",
       "title": "不完美最美",
       "release": "夢想強音合輯 6",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-171-t1",
-      "artist": "A'N'D",
-      "title": "偷偷",
-      "release": "偷偷",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-171-t2",
-      "artist": "A'N'D",
-      "title": "終極一班 5",
-      "release": "偷偷",
       "category": "唱片混音"
     },
     {
@@ -387,55 +163,6 @@
       "category": "唱片混音"
     },
     {
-      "id": "rel-187-t1",
-      "artist": "紅中 x 鍾明軒",
-      "title": "我",
-      "release": "我",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-196-t1",
-      "artist": "六甲樂團 x 梁文音",
-      "title": "小姐請你乎我愛",
-      "release": "小姐請你乎我愛",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-205-t1",
-      "artist": "苟翰中",
-      "title": "假如不曾遇見你",
-      "release": "假如不曾遇見你",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-206-t1",
-      "artist": "黃建為",
-      "title": "我們在一起",
-      "release": "我們在一起",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-217-t1",
-      "artist": "夏和熙",
-      "title": "沈迷於浪漫",
-      "release": "沈迷於浪漫",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-222-t2",
-      "artist": "邵大倫",
-      "title": "你甘知影啦啦啦",
-      "release": "變身",
-      "category": "唱片混音"
-    },
-    {
-      "id": "rel-222-t3",
-      "artist": "邵大倫",
-      "title": "兩個月娘",
-      "release": "變身",
-      "category": "唱片混音"
-    },
-    {
       "id": "rel-223-t3",
       "artist": "柯大堡",
       "title": "浯島尾班機",
@@ -443,15 +170,8 @@
       "category": "唱片混音"
     },
     {
-      "id": "rel-224-t1",
-      "artist": "楊肅浩",
-      "title": "東港溫王爺",
-      "release": "東港溫王爺",
-      "category": "唱片混音"
-    },
-    {
       "id": "rel-225-t4",
-      "artist": "柯大堡",
+      "artist": "楊肅浩",
       "title": "作伙吃早頓",
       "release": "像我這款人",
       "category": "唱片混音"
@@ -464,38 +184,10 @@
       "category": "唱片 Mastering"
     },
     {
-      "id": "rel-291-t1",
-      "artist": "藤井樹 aka 吳子雲",
-      "title": "幸福風鈴",
-      "release": "幸福風鈴",
-      "category": "作詞／作曲"
-    },
-    {
-      "id": "rel-296-t1",
-      "artist": "神木與瞳",
-      "title": "終結",
-      "release": "終結",
-      "category": "作詞／作曲"
-    },
-    {
-      "id": "rel-298-t1",
-      "artist": "黃小琥",
-      "title": "沒完沒了",
-      "release": "沒完沒了",
-      "category": "作詞／作曲"
-    },
-    {
       "id": "rel-310-t1",
       "artist": "馬天宇",
       "title": "拯救世界",
       "release": "拯救世界",
-      "category": "作詞／作曲"
-    },
-    {
-      "id": "rel-312-t1",
-      "artist": "光良",
-      "title": "給自已",
-      "release": "給自已",
       "category": "作詞／作曲"
     },
     {
@@ -506,7 +198,7 @@
       "category": "Podcast"
     }
   ],
-  "tracksWithAudioPreview": 348,
-  "expandedFullAlbums": 1,
+  "tracksWithAudioPreview": 375,
+  "expandedFullAlbums": 31,
   "unmatchedFullAlbums": []
 }

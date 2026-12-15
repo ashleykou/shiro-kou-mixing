@@ -481,7 +481,13 @@
     }
   },
   "t::李沛瑋::心花漾": {
-    "itunes": null,
+    "itunes": {
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/14/e9/d3/14e9d3b3-0202-1849-c7fe-04dfd52193d6/mzaf_7103867869799366292.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/tw/album/%E5%BF%83%E8%8A%B1%E6%BC%BE-%E7%8D%A8%E5%94%B1%E7%89%88/1096524554?i=1096524768&uo=4",
+      "itunesTrackName": "心花漾 (獨唱版)",
+      "itunesArtistName": "李沛瑋",
+      "itunesArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/22/0f/4e/220f4e7d-8f8c-a1d0-8671-b9e203677fe2/4712978493338.jpg/600x600bb.jpg"
+    },
     "youtube": null
   },
   "t::林正::兩隻老虎": {
@@ -1518,7 +1524,13 @@
     }
   },
   "t::陳柏州（Q 毛老師）::飛行學校": {
-    "itunes": null,
+    "itunes": {
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b5/e5/fa/b5e5fa23-3b13-cf48-49fd-27609cad3d60/mzaf_9787216109917438351.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/tw/album/%E9%A3%9B%E8%A1%8C%E5%AD%B8%E6%A0%A1-school-of-flight/1298448780?i=1298449093&uo=4",
+      "itunesTrackName": "飛行學校 School of flight",
+      "itunesArtistName": "陳柏州",
+      "itunesArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/57/91/5c/57915cd8-3c35-2328-2296-9bb88b1b16b4/cover.jpg/600x600bb.jpg"
+    },
     "youtube": null
   },
   "t::甜約翰::留給你的我從未": {
@@ -1538,7 +1550,13 @@
     }
   },
   "t::陳柏州（Q 毛老師）::Morning Star": {
-    "itunes": null,
+    "itunes": {
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4b/83/03/4b830337-5b16-7006-aa7d-90704d7f215a/mzaf_8584026836698730348.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/tw/album/morning-star/1298448780?i=1298449092&uo=4",
+      "itunesTrackName": "Morning Star",
+      "itunesArtistName": "陳柏州",
+      "itunesArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/57/91/5c/57915cd8-3c35-2328-2296-9bb88b1b16b4/cover.jpg/600x600bb.jpg"
+    },
     "youtube": null
   },
   "t::甜約翰::日晷": {
@@ -1551,15 +1569,33 @@
     }
   },
   "t::陳柏州（Q 毛老師）::噴噴進行曲": {
-    "itunes": null,
+    "itunes": {
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/75/25/f8/7525f828-47c0-dcf7-7732-6086718da970/mzaf_14024520495916776472.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/tw/album/%E5%99%B4%E5%99%B4%E9%80%B2%E8%A1%8C%E6%9B%B2-teron/1298448780?i=1298449095&uo=4",
+      "itunesTrackName": "噴噴進行曲 Teron",
+      "itunesArtistName": "陳柏州",
+      "itunesArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/57/91/5c/57915cd8-3c35-2328-2296-9bb88b1b16b4/cover.jpg/600x600bb.jpg"
+    },
     "youtube": null
   },
   "t::陳柏州（Q 毛老師）::Karma": {
-    "itunes": null,
+    "itunes": {
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f9/33/0a/f9330a66-a539-8809-29c7-438e78450b87/mzaf_14155237943261530737.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/tw/album/karma/1298448780?i=1298449096&uo=4",
+      "itunesTrackName": "Karma",
+      "itunesArtistName": "陳柏州",
+      "itunesArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/57/91/5c/57915cd8-3c35-2328-2296-9bb88b1b16b4/cover.jpg/600x600bb.jpg"
+    },
     "youtube": null
   },
   "t::陳柏州（Q 毛老師）::Legacy": {
-    "itunes": null,
+    "itunes": {
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/76/a9/22/76a922cf-38dc-8aae-9c9e-30d4f0156ddc/mzaf_15464368236244174299.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/tw/album/legacy/1298448780?i=1298449094&uo=4",
+      "itunesTrackName": "Legacy",
+      "itunesArtistName": "陳柏州",
+      "itunesArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/57/91/5c/57915cd8-3c35-2328-2296-9bb88b1b16b4/cover.jpg/600x600bb.jpg"
+    },
     "youtube": null
   },
   "t::理想混蛋::行星": {
@@ -1887,7 +1923,12 @@
   },
   "t::老王樂隊::你啊你啊": {
     "itunes": null,
-    "youtube": null
+    "youtube": {
+      "youtubeId": "e69jHUyhqZk",
+      "youtubeUrl": "https://www.youtube.com/watch?v=e69jHUyhqZk",
+      "youtubeTitle": "老王樂隊｜你啊你啊 Cover -TME特別翻唱企劃「返場」之「華語金曲：10 20 30」【原唱：waawei 魏如萱 】",
+      "youtubeChannel": "老王樂隊"
+    }
   },
   "t::七月半::Beautiful的你莫走": {
     "itunes": null,
@@ -1932,8 +1973,19 @@
     }
   },
   "t::野東西::我給妳滿滿的 to ko na mimina itorojimo": {
-    "itunes": null,
-    "youtube": null
+    "itunes": {
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1e/02/31/1e023108-d670-36c4-2eb4-a3e141a00fd7/mzaf_12458334128877693388.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/tw/album/to-ko-na-mimina-itorojimo-%E6%88%91%E7%B5%A6%E5%A6%B3%E6%BB%BF%E6%BB%BF%E7%9A%84/1571109806?i=1571109811&uo=4",
+      "itunesTrackName": "to ko na mimina itorojimo 我給妳滿滿的",
+      "itunesArtistName": "野東西",
+      "itunesArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ef/f1/58/eff158bd-3f83-1955-b3fd-445fb4b01ef7/193017046236.jpg/600x600bb.jpg"
+    },
+    "youtube": {
+      "youtubeId": "8R0j3ZAwtmA",
+      "youtubeUrl": "https://www.youtube.com/watch?v=8R0j3ZAwtmA",
+      "youtubeTitle": "我給妳滿滿的 to ko na mimina itorojimo",
+      "youtubeChannel": "Wild Thing - Topic"
+    }
   },
   "t::野東西::蘭嶼幣 nizpi": {
     "itunes": null,
@@ -1945,12 +1997,34 @@
     }
   },
   "t::野東西::我知道我要什麼 ko ka tangan o ko vazey": {
-    "itunes": null,
-    "youtube": null
+    "itunes": {
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7b/1f/30/7b1f309c-f299-bc54-40fa-c8ec1b0dfe6e/mzaf_5443131097926634579.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/tw/album/ko-ka-tangan-o-ko-vazey-%E6%88%91%E7%9F%A5%E9%81%93%E6%88%91%E8%A6%81%E4%BB%80%E9%BA%BC/1571109806?i=1571109812&uo=4",
+      "itunesTrackName": "ko ka tangan o ko vazey 我知道我要什麼",
+      "itunesArtistName": "野東西",
+      "itunesArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ef/f1/58/eff158bd-3f83-1955-b3fd-445fb4b01ef7/193017046236.jpg/600x600bb.jpg"
+    },
+    "youtube": {
+      "youtubeId": "7O4TpYb50hs",
+      "youtubeUrl": "https://www.youtube.com/watch?v=7O4TpYb50hs",
+      "youtubeTitle": "我知道我要什麼 ko ka tangan o ko vazey",
+      "youtubeChannel": "Wild Thing - Topic"
+    }
   },
   "t::野東西::上帝 si ya ma ta do to": {
-    "itunes": null,
-    "youtube": null
+    "itunes": {
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/77/c3/af/77c3af86-1df2-2f5e-d592-646bdcd49624/mzaf_10430656243612705981.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/tw/album/si-ya-ma-ta-do-to-%E4%B8%8A%E5%B8%9D/1571109806?i=1571109814&uo=4",
+      "itunesTrackName": "si ya ma ta do to 上帝",
+      "itunesArtistName": "野東西",
+      "itunesArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ef/f1/58/eff158bd-3f83-1955-b3fd-445fb4b01ef7/193017046236.jpg/600x600bb.jpg"
+    },
+    "youtube": {
+      "youtubeId": "yNAaKNOKDvc",
+      "youtubeUrl": "https://www.youtube.com/watch?v=yNAaKNOKDvc",
+      "youtubeTitle": "Wild Thing 野東西 - 上帝 The God  [Official Music Video]",
+      "youtubeChannel": "Wild Thing 野東西"
+    }
   },
   "t::蕭閎仁::你最在乎的事": {
     "itunes": null,
@@ -1971,8 +2045,19 @@
     }
   },
   "t::野東西::好了啦 chanam": {
-    "itunes": null,
-    "youtube": null
+    "itunes": {
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b3/b5/60/b3b560a1-cbb7-aa69-bb24-61a005a70226/mzaf_4656373821225754042.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/tw/album/chanam-%E5%A5%BD%E4%BA%86%E5%95%A6/1571109806?i=1571109907&uo=4",
+      "itunesTrackName": "chanam 好了啦",
+      "itunesArtistName": "野東西",
+      "itunesArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ef/f1/58/eff158bd-3f83-1955-b3fd-445fb4b01ef7/193017046236.jpg/600x600bb.jpg"
+    },
+    "youtube": {
+      "youtubeId": "Ip5u9dH0iP4",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Ip5u9dH0iP4",
+      "youtubeTitle": "好了啦 chanam",
+      "youtubeChannel": "Wild Thing - Topic"
+    }
   },
   "t::蕭閎仁::媽，你煮的尚好吃": {
     "itunes": null,
@@ -2113,8 +2198,19 @@
     }
   },
   "t::彭佳慧::ㄧ家伙仔": {
-    "itunes": null,
-    "youtube": null
+    "itunes": {
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/84/98/d3/8498d3df-a686-f3d6-9c47-5412bbeceabc/mzaf_13619751482296374862.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/tw/album/%E4%B8%80%E5%AE%B6%E4%BC%99%E4%BB%94-%E9%9B%BB%E5%BD%B1-%E8%A9%90%E5%9C%98%E5%9C%93-%E4%B8%BB%E9%A1%8C%E6%9B%B2/1660218360?i=1660218361&uo=4",
+      "itunesTrackName": "一家伙仔 (電影《詐團圓》主題曲)",
+      "itunesArtistName": "彭佳慧",
+      "itunesArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/8e/32/eb/8e32eb9e-703d-aedb-2549-3c3bdf1e624c/196589730022.jpg/600x600bb.jpg"
+    },
+    "youtube": {
+      "youtubeId": "IscRZzlQpd8",
+      "youtubeUrl": "https://www.youtube.com/watch?v=IscRZzlQpd8",
+      "youtubeTitle": "彭佳慧 Julia Peng《一家伙仔 Altogether》Official MV - 電影「詐團圓」主題曲",
+      "youtubeChannel": "彭佳慧 Julia Peng"
+    }
   },
   "t::彭佳慧::詐團圓": {
     "itunes": null,
@@ -2242,7 +2338,12 @@
   },
   "t::品冠::愈愛愈配": {
     "itunes": null,
-    "youtube": null
+    "youtube": {
+      "youtubeId": "3MxUHLFZQyo",
+      "youtubeUrl": "https://www.youtube.com/watch?v=3MxUHLFZQyo",
+      "youtubeTitle": "品冠Victor Wong《越愛越配》Both Sides Love Official 完整版 MV [HD]",
+      "youtubeChannel": "種子音樂有限公司"
+    }
   },
   "t::魏如萱::蝸牛": {
     "itunes": null,
@@ -2360,11 +2461,23 @@
     }
   },
   "t::柯有倫::喂": {
-    "itunes": null,
+    "itunes": {
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/46/6b/c8466b6e-6f9f-0437-32bd-35f1b724b240/mzaf_16464510414144806943.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/tw/album/%E5%96%82/716614566?i=716614683&uo=4",
+      "itunesTrackName": "喂",
+      "itunesArtistName": "柯有倫",
+      "itunesArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/66/7e/50/667e50fc-c488-4223-0278-3d83ecc7f35a/OST.jpg/600x600bb.jpg"
+    },
     "youtube": null
   },
   "t::南拳媽媽::孤單遊戲": {
-    "itunes": null,
+    "itunes": {
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/aa/91/c9aa91e6-a2cd-0744-8dfd-a6b946218abf/mzaf_4188633850336083124.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/tw/album/%E5%AD%A4%E5%96%AE%E9%81%8A%E6%88%B2/1113911614?i=1113911790&uo=4",
+      "itunesTrackName": "孤單遊戲",
+      "itunesArtistName": "南拳媽媽",
+      "itunesArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/aa/7a/9baa7a30-31df-7803-0dd2-798b8080dec7/4712755013179_new.jpg/600x600bb.jpg"
+    },
     "youtube": null
   },
   "t::南拳媽媽::誰是你好朋友": {
@@ -2395,7 +2508,12 @@
   },
   "t::李岳::沒有人可以叫你寶貝": {
     "itunes": null,
-    "youtube": null
+    "youtube": {
+      "youtubeId": "llt0RnmLFY4",
+      "youtubeUrl": "https://www.youtube.com/watch?v=llt0RnmLFY4",
+      "youtubeTitle": "元氣 G-Boys - 沒有人可以叫你寶貝",
+      "youtubeChannel": "POH LING Tan"
+    }
   },
   "t::硬式紅茶::抬抬頭": {
     "itunes": null,
@@ -2525,7 +2643,13 @@
     }
   },
   "t::大事件::放了原諒": {
-    "itunes": null,
+    "itunes": {
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7d/f5/6a/7df56a6b-16ed-758f-debd-97167d9a6ed7/mzaf_9700583493183336559.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/tw/album/%E6%94%BE%E4%BA%86%E5%8E%9F%E8%AB%92/1580281161?i=1580281164&uo=4",
+      "itunesTrackName": "放了原諒",
+      "itunesArtistName": "大事件",
+      "itunesArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bd/86/de/bd86de4f-4df2-1ae5-da92-e53c861cb84a/193017029000.jpg/600x600bb.jpg"
+    },
     "youtube": null
   },
   "t::大事件::Robot": {
@@ -2538,7 +2662,13 @@
     }
   },
   "t::大事件::1%的可能性": {
-    "itunes": null,
+    "itunes": {
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/14/4a/85/144a8522-5b1a-2d57-f0a0-df5e4d67f100/mzaf_12173690551241049939.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/tw/album/1-%E7%9A%84%E5%8F%AF%E8%83%BD%E6%80%A7/1580281161?i=1580281167&uo=4",
+      "itunesTrackName": "1%的可能性",
+      "itunesArtistName": "大事件",
+      "itunesArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bd/86/de/bd86de4f-4df2-1ae5-da92-e53c861cb84a/193017029000.jpg/600x600bb.jpg"
+    },
     "youtube": null
   },
   "t::趙治德::眼前的我": {
@@ -2551,7 +2681,13 @@
     }
   },
   "t::大事件::癮": {
-    "itunes": null,
+    "itunes": {
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/11/66/2e/11662e42-447f-e2a6-a697-74de1ca83a55/mzaf_1600901130881562972.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/tw/album/%E7%99%AE/1580281161?i=1580281165&uo=4",
+      "itunesTrackName": "癮",
+      "itunesArtistName": "大事件",
+      "itunesArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bd/86/de/bd86de4f-4df2-1ae5-da92-e53c861cb84a/193017029000.jpg/600x600bb.jpg"
+    },
     "youtube": null
   },
   "t::不寂寞樂團-阿京::說不愛就不愛": {
@@ -2782,7 +2918,12 @@
   },
   "t::時代少年團 嚴浩翔 馬嘉祺::若想念飛行": {
     "itunes": null,
-    "youtube": null
+    "youtube": {
+      "youtubeId": "RSl1RwCftEI",
+      "youtubeUrl": "https://www.youtube.com/watch?v=RSl1RwCftEI",
+      "youtubeTitle": "【TNT时代少年团 马嘉祺 严浩翔】《若想念飞行》ENG SUB “乌托邦乐园” 舞台版MV｜欢迎光临「乌托邦乐园」。今日游玩顺序：旋转木马 → 尘烟寻光 → 想念花园 → 沉浸鬼屋 → 烟花秋千",
+      "youtubeChannel": "TNT时代少年团物料合集"
+    }
   },
   "t::徹摩::源自穹蒼": {
     "itunes": null,
@@ -2991,8 +3132,19 @@
     }
   },
   "t::LonelyElmo::It’s about time": {
-    "itunes": null,
-    "youtube": null
+    "itunes": {
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/23/36/91/23369138-b0af-7941-90bc-553e794a3288/mzaf_6278939462656928852.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/tw/album/its-about-time/1594334069?i=1594334074&uo=4",
+      "itunesTrackName": "It's About Time",
+      "itunesArtistName": "LonelyElmo",
+      "itunesArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/61/90/96/619096af-145a-5a1d-da58-552800a0e78b/193017040692.jpg/600x600bb.jpg"
+    },
+    "youtube": {
+      "youtubeId": "bIDo2Laz8AY",
+      "youtubeUrl": "https://www.youtube.com/watch?v=bIDo2Laz8AY",
+      "youtubeTitle": "It's about time",
+      "youtubeChannel": "LonelyElmo - Topic"
+    }
   },
   "t::LonelyElmo::Goodbye 自己": {
     "itunes": null,
@@ -3167,7 +3319,12 @@
   },
   "t::徐小花::告白宅宅": {
     "itunes": null,
-    "youtube": null
+    "youtube": {
+      "youtubeId": "Rn4uBIiErNU",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Rn4uBIiErNU",
+      "youtubeTitle": "《告白☆宅宅》徐小花 Hana Hsu (Official Music Video)",
+      "youtubeChannel": "徐小花HanaHsu"
+    }
   },
   "t::化學𤠣子::零意識": {
     "itunes": null,
@@ -3223,8 +3380,19 @@
     }
   },
   "t::化學𤠣子::叄拾堂": {
-    "itunes": null,
-    "youtube": null
+    "itunes": {
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/1a/4d/d31a4d75-6f35-5309-3795-33ef9abcbfd0/mzaf_8181207777705776536.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/tw/album/%E5%8F%82%E6%8B%BE%E5%A0%82/1842271802?i=1842271811&uo=4",
+      "itunesTrackName": "参拾堂",
+      "itunesArtistName": "化學猴子",
+      "itunesArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7d/ef/56/7def563e-aad3-2418-2a9f-cc2c58433717/4712899331078.png/600x600bb.jpg"
+    },
+    "youtube": {
+      "youtubeId": "R3DbRW5Dkh4",
+      "youtubeUrl": "https://www.youtube.com/watch?v=R3DbRW5Dkh4",
+      "youtubeTitle": "化學猴子｜《人 Being》 - 参拾堂 at 30(Official MV HD)",
+      "youtubeChannel": "Chemical Monkeys Band化學猴子樂團"
+    }
   },
   "t::化學𤠣子::Life Goes on and on": {
     "itunes": null,
@@ -3237,18 +3405,41 @@
   },
   "t::化學𤠣子::我在未來等你": {
     "itunes": null,
-    "youtube": null
+    "youtube": {
+      "youtubeId": "Zi4t6JMqeWM",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Zi4t6JMqeWM",
+      "youtubeTitle": "化學猴子 - 我在未來等著你",
+      "youtubeChannel": "化學猴子 - Topic"
+    }
   },
   "t::任中強::一念": {
-    "itunes": null,
+    "itunes": {
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/8f/3f/11/8f3f114a-98af-3a12-d205-3de8d8ab5d29/mzaf_5368857229116306331.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/tw/album/%E4%B8%80%E5%BF%B5/1692820030?i=1692820285&uo=4",
+      "itunesTrackName": "一念",
+      "itunesArtistName": "任中強Zain",
+      "itunesArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/91/ae/8a/91ae8a46-6a23-ebb5-1965-63f3a88090ef/120944.jpg/600x600bb.jpg"
+    },
     "youtube": null
   },
   "t::任中強::覺": {
-    "itunes": null,
+    "itunes": {
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/87/7d/06/877d06aa-ecfd-9b81-c7be-960c2b382fe5/mzaf_11771168228345849533.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/tw/album/%E8%A6%BA-feat-%E6%A1%91%E5%B8%83%E4%BC%8A/1692820030?i=1692820295&uo=4",
+      "itunesTrackName": "覺 (feat. 桑布伊)",
+      "itunesArtistName": "任中強Zain",
+      "itunesArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/91/ae/8a/91ae8a46-6a23-ebb5-1965-63f3a88090ef/120944.jpg/600x600bb.jpg"
+    },
     "youtube": null
   },
   "t::任中強::日復一日": {
-    "itunes": null,
+    "itunes": {
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/a5/e9/c2/a5e9c254-17e8-1d9b-2031-ca8cbf0e48ad/mzaf_5682615720479306998.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/tw/album/%E6%97%A5%E5%BE%A9%E4%B8%80%E6%97%A5/1692820030?i=1692820291&uo=4",
+      "itunesTrackName": "日復一日",
+      "itunesArtistName": "任中強Zain",
+      "itunesArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/91/ae/8a/91ae8a46-6a23-ebb5-1965-63f3a88090ef/120944.jpg/600x600bb.jpg"
+    },
     "youtube": null
   },
   "t::Dears 安婕希 小安::那天": {
@@ -3261,7 +3452,13 @@
     }
   },
   "t::任中強::神聖之光": {
-    "itunes": null,
+    "itunes": {
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/9a/a7/eb/9aa7eb7e-613a-d95b-8cbd-a3c5ee37c58e/mzaf_1046659296820807076.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/tw/album/%E7%A5%9E%E8%81%96%E4%B9%8B%E5%85%89/1692820030?i=1692820294&uo=4",
+      "itunesTrackName": "神聖之光",
+      "itunesArtistName": "任中強Zain",
+      "itunesArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/91/ae/8a/91ae8a46-6a23-ebb5-1965-63f3a88090ef/120944.jpg/600x600bb.jpg"
+    },
     "youtube": null
   },
   "t::Dears 安婕希 小安::半熟少年": {
@@ -3291,7 +3488,12 @@
   },
   "t::A'N'D::偷偷": {
     "itunes": null,
-    "youtube": null
+    "youtube": {
+      "youtubeId": "RG5ifmdxuOI",
+      "youtubeUrl": "https://www.youtube.com/watch?v=RG5ifmdxuOI",
+      "youtubeTitle": "KOGIRLS - 偷偷 【終極一班5 插曲】",
+      "youtubeChannel": "CLARES"
+    }
   },
   "t::LARA 粱心頤::虞美人": {
     "itunes": null,
@@ -3513,7 +3715,12 @@
   },
   "t::紅中 x 鍾明軒::我": {
     "itunes": null,
-    "youtube": null
+    "youtube": {
+      "youtubeId": "Y17IVHhY39s",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Y17IVHhY39s",
+      "youtubeTitle": "我 (feat. 鍾明軒)",
+      "youtubeChannel": "紅中 - Topic"
+    }
   },
   "t::羽伶::水仙": {
     "itunes": null,
@@ -3649,7 +3856,12 @@
   },
   "t::六甲樂團 x 梁文音::小姐請你乎我愛": {
     "itunes": null,
-    "youtube": null
+    "youtube": {
+      "youtubeId": "hMOpK0VROdw",
+      "youtubeUrl": "https://www.youtube.com/watch?v=hMOpK0VROdw",
+      "youtubeTitle": "梁文音 Wen Yin Liang – 小姐 請你給我愛 feat. 六甲樂團 (Official Music Video)",
+      "youtubeChannel": "梁文音liangwenyin"
+    }
   },
   "t::曾沛慈::尋找": {
     "itunes": null,
@@ -3722,7 +3934,12 @@
   },
   "t::苟翰中::假如不曾遇見你": {
     "itunes": null,
-    "youtube": null
+    "youtube": {
+      "youtubeId": "WjFOEqpAAlE",
+      "youtubeUrl": "https://www.youtube.com/watch?v=WjFOEqpAAlE",
+      "youtubeTitle": "苟瀚中 - 假如不曾遇見你",
+      "youtubeChannel": "苟瀚中 - Topic"
+    }
   },
   "t::朱孝天::最美的新娘": {
     "itunes": null,
@@ -3752,7 +3969,13 @@
     }
   },
   "t::黃建為::我們在一起": {
-    "itunes": null,
+    "itunes": {
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/60/eb/6a/60eb6abf-84ed-7b74-fc40-2ba40c9910a9/mzaf_14402589452363626801.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/tw/album/%E6%88%91%E5%80%91%E5%9C%A8%E4%B8%80%E8%B5%B7/1484609473?i=1484609474&uo=4",
+      "itunesTrackName": "我們在一起",
+      "itunesArtistName": "黃建為",
+      "itunesArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/2a/15/1e/2a151eca-7742-4b2c-225a-9cd3fba031c9/Cover.jpg/600x600bb.jpg"
+    },
     "youtube": null
   },
   "t::南西肯恩::煙花": {
@@ -3856,8 +4079,19 @@
     }
   },
   "t::夏和熙::沈迷於浪漫": {
-    "itunes": null,
-    "youtube": null
+    "itunes": {
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/e4/ad/dbe4ad6b-1df5-63b9-6928-a6052ec35b25/mzaf_11232759268007748044.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/tw/album/%E6%B2%89%E8%BF%B7%E6%96%BC%E6%B5%AA%E6%BC%AB-%E5%BD%B1%E9%9B%86-%E6%88%91%E8%AA%AA%E6%84%9B%E4%BD%A0%E6%98%AF%E7%9C%9F%E7%9A%84-%E6%8F%92%E6%9B%B2/1873971930?i=1873972033&uo=4",
+      "itunesTrackName": "沉迷於浪漫 (影集《我說愛你是真的》 插曲)",
+      "itunesArtistName": "夏和熙 SHX",
+      "itunesArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ff/e8/3e/ffe83e76-a10c-0102-8289-5a97a6eafb8e/cover.jpg/600x600bb.jpg"
+    },
+    "youtube": {
+      "youtubeId": "OOkHcxEq6pE",
+      "youtubeUrl": "https://www.youtube.com/watch?v=OOkHcxEq6pE",
+      "youtubeTitle": "夏和熙 SHX - 沉迷於浪漫 『你靠近的那一瞬 空氣變甜 我分不清 是夢境 還是你在眼前 沉迷於浪漫 不問真假』【影集《我說愛你是真的》 插曲】",
+      "youtubeChannel": "娱乐金曲榜"
+    }
   },
   "t::忒修斯 feat. 流氓阿德::憨孫仔": {
     "itunes": null,
@@ -3917,12 +4151,28 @@
     }
   },
   "t::邵大倫::兩個月娘": {
-    "itunes": null,
-    "youtube": null
+    "itunes": {
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/e4/6e/fa/e46efaf8-52f2-591a-4be4-6789f62bc719/mzaf_11584283046122956266.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/tw/album/%E5%85%A9%E4%B8%AA%E6%9C%88%E5%A8%98/1662474188?i=1662474195&uo=4",
+      "itunesTrackName": "兩个月娘",
+      "itunesArtistName": "邵大倫",
+      "itunesArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/cc/dc/1b/ccdc1b6e-9ee8-a4d8-388c-9be45ee50e01/193017089912.jpg/600x600bb.jpg"
+    },
+    "youtube": {
+      "youtubeId": "TpjfCmaEbPk",
+      "youtubeUrl": "https://www.youtube.com/watch?v=TpjfCmaEbPk",
+      "youtubeTitle": "邵大倫Tuā-lián【兩个月娘】2023『出一支喙』官方歌詞版MV (Official Lyric Video)",
+      "youtubeChannel": "邵大倫 ShaoDaLun"
+    }
   },
   "t::邵大倫::你甘知影啦啦啦": {
     "itunes": null,
-    "youtube": null
+    "youtube": {
+      "youtubeId": "AjiblCR5AnE",
+      "youtubeUrl": "https://www.youtube.com/watch?v=AjiblCR5AnE",
+      "youtubeTitle": "邵大倫【你敢知影啥物叫做啦啦啦 LaLaLa Means I Love You】官方歌詞版MV",
+      "youtubeChannel": "邵大倫 ShaoDaLun"
+    }
   },
   "t::柯大堡::情落深坑": {
     "itunes": null,
@@ -4371,7 +4621,12 @@
   },
   "t::藤井樹 aka 吳子雲::幸福風鈴": {
     "itunes": null,
-    "youtube": null
+    "youtube": {
+      "youtubeId": "ElWPVnPDfuk",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ElWPVnPDfuk",
+      "youtubeTitle": "藤井樹 我們不結婚好嗎 - 幸福風鈴",
+      "youtubeChannel": "Kit Ying Lang"
+    }
   },
   "t::藤井樹 aka 吳子雲::當冬夜漸暖": {
     "itunes": null,
@@ -4454,8 +4709,19 @@
     }
   },
   "t::神木與瞳::終結": {
-    "itunes": null,
-    "youtube": null
+    "itunes": {
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b5/16/5e/b5165e97-80fa-bd86-6d67-6ba087636d0c/mzaf_7906262281943858064.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/tw/album/%E7%B5%82%E7%B5%90/1442422931?i=1442422970&uo=4",
+      "itunesTrackName": "終結",
+      "itunesArtistName": "神木與瞳",
+      "itunesArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/70/73/ec/7073eca4-bb2f-f8da-c8a3-c950d442560d/00602517805613.rgb.jpg/600x600bb.jpg"
+    },
+    "youtube": {
+      "youtubeId": "cuYLt_3yIOA",
+      "youtubeUrl": "https://www.youtube.com/watch?v=cuYLt_3yIOA",
+      "youtubeTitle": "终结 神木与瞳 (歌词版)",
+      "youtubeChannel": "GM Lyric"
+    }
   },
   "t::神木與瞳::跟我一起怪": {
     "itunes": null,
@@ -4476,7 +4742,13 @@
     }
   },
   "t::黃小琥::沒完沒了": {
-    "itunes": null,
+    "itunes": {
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7a/ed/9d/7aed9d0c-5f19-fa5f-2725-d4b5ea15697c/mzaf_10203919819911383390.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/tw/album/%E6%B2%92%E5%AE%8C%E6%B2%92%E4%BA%86/540287837?i=540287932&uo=4",
+      "itunesTrackName": "沒完沒了",
+      "itunesArtistName": "黃小琥",
+      "itunesArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/27/4f/ec/274fec84-63ac-0c8e-050f-f3fee4c46b03/825646832101.jpg/600x600bb.jpg"
+    },
     "youtube": null
   },
   "t::王心如::原諒": {
@@ -4610,8 +4882,19 @@
     }
   },
   "t::光良::給自已": {
-    "itunes": null,
-    "youtube": null
+    "itunes": {
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/29/c2/e4/29c2e45c-0310-4e47-d2ce-a0498115783d/mzaf_13966828236068907529.plus.aac.p.m4a",
+      "appleMusicUrl": "https://music.apple.com/tw/album/%E7%B5%A6%E8%87%AA%E5%B7%B1/672374335?i=672374337&uo=4",
+      "itunesTrackName": "給自己",
+      "itunesArtistName": "光良",
+      "itunesArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4f/69/7f/4f697f8c-bfb4-af0f-c444-5c0c47e82c40/4717480182398.jpg/600x600bb.jpg"
+    },
+    "youtube": {
+      "youtubeId": "gt9P4uIBd3w",
+      "youtubeUrl": "https://www.youtube.com/watch?v=gt9P4uIBd3w",
+      "youtubeTitle": "光良最新專輯搶先試聽《給自己》",
+      "youtubeChannel": "光良官方專屬頻道 Michael Wong's Official Channel"
+    }
   },
   "t::Asche アッシュ::불빨간사춘기 / 나의 사춘기에게 （BOL4 / To my youth）": {
     "itunes": null,
@@ -4694,5 +4977,45 @@
       "youtubeUrl": "https://www.youtube.com/watch?v=jM14hFlosts",
       "youtubeTitle": "李沛瑋《沿著海》"
     }
+  },
+  "t::夢想強音合輯 6::不完美最美": {
+    "itunes": null,
+    "youtube": {
+      "youtubeId": "8CMtueKvsQk",
+      "youtubeUrl": "https://www.youtube.com/watch?v=8CMtueKvsQk",
+      "youtubeTitle": "王凱琪 - 不完美最完美",
+      "youtubeChannel": "王凯琪 - Topic"
+    }
+  },
+  "t::柯大堡::東港溫王爺": {
+    "itunes": {
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/73/5a/2e735afb-0318-3ecb-7b95-e9fed6f8a6b9/mzaf_4943304587067884345.plus.aac.p.m4a",
+      "appleMusicUrl": null,
+      "itunesTrackName": "東港溫王爺",
+      "itunesArtistName": "柯大堡",
+      "itunesArtwork": null
+    },
+    "youtube": {
+      "youtubeId": "255bJL-tT5k",
+      "youtubeUrl": "https://www.youtube.com/watch?v=255bJL-tT5k",
+      "youtubeTitle": "【東港溫王爺】by 柯大堡_歌詞版MV_Official Audio",
+      "youtubeChannel": "柯大堡・台客電力公司"
+    }
+  },
+  "t::楊肅浩::像我這款人": {
+    "itunes": null,
+    "youtube": null
+  },
+  "t::楊肅浩::八月初八": {
+    "itunes": null,
+    "youtube": null
+  },
+  "t::楊肅浩::作伙吃早頓": {
+    "itunes": null,
+    "youtube": null
+  },
+  "t::楊肅浩::皇民戰士大軍伕": {
+    "itunes": null,
+    "youtube": null
   }
 }

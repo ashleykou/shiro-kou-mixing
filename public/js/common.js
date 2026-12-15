@@ -68,7 +68,7 @@ export function renderHeader(activeKey) {
       <a href="/" class="brand-lockup" aria-label="康小白 Shiro Kou 首頁">
         <img src="/assets/brand/ending-fairy-logo.png" alt="Ending Fairy Audio Engineering" class="brand-logo-img" />
         <span class="brand-text-stack">
-          <span class="brand-name"><span class="gold-dot"></span>SHIRO KOU 康小白</span>
+          <span class="brand-name">康小白 SHIRO KOU</span>
           <span class="brand-sub">Mixing &amp; Mastering</span>
         </span>
       </a>
@@ -105,8 +105,8 @@ export function renderFooter(meta, { showHeroNote = false } = {}) {
       <div class="footer-stack">
         <div class="footer-brand-row">
           <img src="/assets/brand/ending-fairy-logo.png" alt="Ending Fairy Audio Engineering" style="height:40px;width:auto;object-fit:contain;" />
-          <div>
-            <div class="brand-name"><span class="gold-dot"></span>康小白 SHIRO KOU</div>
+          <div class="footer-brand-stack">
+            <div class="brand-name">康小白 SHIRO KOU</div>
             <div class="brand-sub" style="margin-top:2px;">Ending Fairy Audio Engineering 結尾妖精聲音工程</div>
           </div>
         </div>

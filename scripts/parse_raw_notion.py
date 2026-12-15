@@ -198,8 +198,9 @@ def extract_tracks_from_lines(
         primary_href = hrefs[0] if hrefs else None
         yt_id = extract_youtube_id(primary_href)
 
-        # Check if line has song brackets 《...》
-        song_matches = re.findall(r"《([^》]+)》", txt)
+        # Check if line has song brackets 《...》 (ignore 《drama/movie》 nested inside parenthetical OST notes)
+        txt_outside_ost_parens = re.sub(r"[（(][^）)]*《[^》]+》[^）)]*[）)]", "", txt)
+        song_matches = re.findall(r"《([^》]+)》", txt_outside_ost_parens)
 
         # Detect album header line like 【30出頭】專輯... or 《專輯名》專輯
         is_album_header = (
@@ -525,6 +526,7 @@ def parse_credit(credit_raw: dict) -> dict:
 
                 # Special case: col0 has a sub_header (e.g. 歐開合唱團) and no image
                 artist_name = cur_artist or ""
+                trailing_next_artist = None
                 cover_url = None
                 video_url = None
                 extra_left_texts = []
@@ -536,7 +538,10 @@ def parse_credit(credit_raw: dict) -> dict:
                     elif ct == "video" and c.get("video") and c["video"].get("src"):
                         video_url = c["video"]["src"]
                     elif ct == "sub_header" and (c.get("text") or "").strip():
-                        artist_name = c["text"].strip()
+                        if cover_url or video_url:
+                            trailing_next_artist = c["text"].strip()
+                        else:
+                            artist_name = c["text"].strip()
                     elif ct == "text" and (c.get("text") or "").strip():
                         extra_left_texts.append(c)
 
@@ -565,6 +570,8 @@ def parse_credit(credit_raw: dict) -> dict:
                     extra_left_texts + right_blocks,
                     b["id"],
                 )
+                if trailing_next_artist:
+                    cur_artist = trailing_next_artist
                 i += 1
                 continue
 
@@ -625,15 +632,24 @@ def parse_credit(credit_raw: dict) -> dict:
         if cur_cat in text_cat_map:
             key = text_cat_map[cur_cat]
             if t == "text" and txt:
+                segs = [
+                    dict(s, href=clean_internal_href(s.get("href")))
+                    for s in (b.get("segments") or [])
+                ]
+                while segs and not (segs[0].get("text") or "").lstrip("\r\n "):
+                    segs.pop(0)
+                if segs:
+                    segs[0]["text"] = (segs[0].get("text") or "").lstrip("\r\n")
+                while segs and not (segs[-1].get("text") or "").rstrip("\r\n "):
+                    segs.pop()
+                if segs:
+                    segs[-1]["text"] = (segs[-1].get("text") or "").rstrip("\r\n")
                 text_sections[key].append(
                     {
                         "id": b["id"],
                         "type": "text",
                         "text": txt,
-                        "segments": [
-                            dict(s, href=clean_internal_href(s.get("href")))
-                            for s in (b.get("segments") or [])
-                        ],
+                        "segments": segs,
                     }
                 )
             elif t == "video" and b.get("video"):
