@@ -17,7 +17,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-ROOT = Path("/Users/SONYpa/.gemini/antigravity/scratch/shiro-kou-mixing")
+ROOT = Path(__file__).resolve().parent.parent
 PARSED_PATH = ROOT / "data" / "parsed-notion.json"
 CACHE_PATH = ROOT / "data" / "media-cache.json"
 OVERRIDES_PATH = ROOT / "data" / "media-overrides.json"

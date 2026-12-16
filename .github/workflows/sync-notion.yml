@@ -3,8 +3,8 @@ name: Sync from Notion
 on:
   workflow_dispatch:
   schedule:
-    # 每天台灣時間清晨 04:00 (UTC 20:00) 自動同步一次 Notion 更新
-    - cron: "0 20 * * *"
+    # 每 6 小時自動從 Notion 同步一次（台灣時間 04:00 / 10:00 / 16:00 / 22:00），也可隨時點 Run workflow 立即同步
+    - cron: "0 2,8,14,20 * * *"
 
 permissions:
   contents: write

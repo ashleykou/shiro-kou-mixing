@@ -21,6 +21,8 @@ from __future__ import annotations
 import json
 import os
 import sys
+import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -56,16 +58,33 @@ def load_env_local():
 
 def notion_get(path: str, token: str) -> dict:
     url = f"https://api.notion.com/v1{path}"
-    req = urllib.request.Request(
-        url,
-        headers={
-            "Authorization": f"Bearer {token}",
-            "Notion-Version": NOTION_VERSION,
-            "Accept": "application/json",
-        },
-    )
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+    for attempt in range(6):
+        req = urllib.request.Request(
+            url,
+            headers={
+                "Authorization": f"Bearer {token}",
+                "Notion-Version": NOTION_VERSION,
+                "Accept": "application/json",
+            },
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as exc:
+            if exc.code == 429:
+                retry_after = float(exc.headers.get("Retry-After", 1.5 * (attempt + 1)))
+                time.sleep(max(retry_after, 1.0))
+                continue
+            if exc.code >= 500 and attempt < 5:
+                time.sleep(1.5 * (attempt + 1))
+                continue
+            raise
+        except Exception:
+            if attempt < 5:
+                time.sleep(1.2 * (attempt + 1))
+                continue
+            raise
+    raise RuntimeError(f"Notion API request failed after retries: {path}")
 
 
 def fetch_block_children(block_id: str, token: str) -> list[dict]:
@@ -161,6 +180,9 @@ def convert_notion_block(b: dict, token: str) -> dict:
             src = (payload.get("file") or {}).get("url", "")
         elif payload.get("url"):
             src = payload["url"]
+        yt_id = parser.extract_youtube_id(src)
+        if yt_id:
+            src = f"https://www.youtube.com/embed/{yt_id}"
         cap_txt, _ = convert_rich_text(payload.get("caption", []))
         out["video"] = {"src": src, "caption": cap_txt}
     elif btype == "bookmark":

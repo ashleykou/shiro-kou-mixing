@@ -17,7 +17,7 @@ import time
 import urllib.parse
 from pathlib import Path
 
-ROOT = Path("/Users/SONYpa/.gemini/antigravity/scratch/shiro-kou-mixing")
+ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 import download_and_enrich as E  # noqa: E402
 

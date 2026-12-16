@@ -5,7 +5,7 @@
     "brandZh": "結尾妖精聲音工程",
     "email": "ashleykou@gmail.com",
     "spotifyUrl": "https://pse.is/5ryca9",
-    "lastSyncedAt": "2026-12-15T22:54:58.258419+00:00",
+    "lastSyncedAt": "2026-12-16T12:11:30.424454+00:00",
     "notionPageIds": {
       "entrance": "0f3dcee3f0494256baabe90fa39815e7",
       "credit": "1c1ffd9b41fd4107aae2e7715b81dddc",
@@ -23,7 +23,8 @@
       "入行 20+ 年",
       "參與流行音樂的身份包括詞曲作者、編曲、歌手、製作人等",
       "目前專職混音及母帶後期處理",
-      "混音資歷 10 年以上，參與超過 1000+ 首作品的混音及 2000+ 首作品的母帶後期處理",
+      "混音資歷 10 年以上",
+      "參與超過 1000+ 首作品的混音及 2000+ 首作品的母帶後期處理",
       "經手過的語言包括中文、閩南語、閩東語、客語、原住民母語、粵語、梵文、日文、韓文、英文、印尼文等",
       "混音作品於 Youtube 及串流平台點閱次數累計超過 10 億次"
     ],
@@ -386,31 +387,35 @@
         "type": "sub_sub_header"
       },
       {
-        "href": "https://alpine-act-80e.notion.site/961818c3cfbf4ab3b9820df7c803bd06?pvs=25",
-        "id": "32f1afb6-8cbf-802c-9374-f21bd4c4df82",
+        "bookmark": {
+          "description": "林正 Jan Lin：音樂製作 / 配唱錄音 / Vocal Edit / 合聲編寫。",
+          "href": "https://janlinmusic.com/#home",
+          "title": "林正 Jan Lin｜音樂製作 / 配唱錄音 / Vocal Edit / 合聲編寫"
+        },
+        "id": "4381afb6-8cbf-806b-866e-d185a4644bb7",
         "segments": [
           {
             "bold": false,
             "code": false,
-            "color": "var(--c-regEmoCol)",
-            "href": "https://alpine-act-80e.notion.site/961818c3cfbf4ab3b9820df7c803bd06?pvs=25",
+            "color": "var(--c-texPri)",
+            "href": "https://janlinmusic.com/#home",
             "italic": false,
-            "text": "🎙️"
+            "text": "林正 Jan Lin｜音樂製作 / 配唱錄音 / Vocal Edit / 合聲編寫林正 Jan Lin：音樂製作 / 配唱錄音 / Vocal Edit / 合聲編寫。"
           },
           {
             "bold": false,
             "code": false,
-            "color": null,
-            "href": "https://alpine-act-80e.notion.site/961818c3cfbf4ab3b9820df7c803bd06?pvs=25",
+            "color": "var(--c-texSec)",
+            "href": "https://janlinmusic.com/#home",
             "italic": false,
-            "text": "配唱製作／合聲編寫／人聲後製編輯 "
+            "text": "https://janlinmusic.com/#home"
           }
         ],
-        "text": "🎙️配唱製作／合聲編寫／人聲後製編輯",
-        "type": "alias"
+        "text": "林正 Jan Lin｜音樂製作 / 配唱錄音 / Vocal Edit / 合聲編寫林正 Jan Lin：音樂製作 / 配唱錄音 / Vocal Edit / 合聲編寫。https://janlinmusic.com/#home",
+        "type": "bookmark"
       },
       {
-        "id": "3b91afb6-8cbf-8050-8c5b-daa713c84a6e",
+        "id": "4381afb6-8cbf-80b3-90f0-c312f78192e9",
         "segments": [],
         "text": "",
         "type": "text"
@@ -3948,7 +3953,7 @@
         "albumTitle": "戀人未滿",
         "coverOriginalUrl": null,
         "coverImage": "/assets/media/blk-816dd98aa4e9406e.jpg",
-        "videoEmbedUrl": "https://file.notion.com/f/f/c94c8a9f-d447-4feb-a4ea-f9caa7cf09ec/826e57e2-6b61-49ee-a7c6-fb8c8ace6edf/SHE%E7%99%BB%E6%B5%99%E6%B1%9F%E6%98%A5%E6%99%9A%E9%80%A3%E5%94%B15%E9%A6%96%E6%AD%8C___S.H.E._%E7%99%BB%E6%B5%99%E6%B1%9F%E6%98%A5%E6%99%9A%E9%96%8B%E5%94%B1QQ_%E7%9C%9F%E7%9A%84%E6%98%AF%E6%99%82%E4%BB%A3%E7%9A%84%E7%9C%BC%E6%B7%9A_%E4%B8%83%E5%85%AB%E5%B9%B4%E7%B4%9A%E7%94%9F%E8%81%BD%E4%BA%86%E5%BE%88%E6%84%9F%E5%8B%95_....__%E6%AD%8C%E5%96%AE%EF%BC%9A%E6%88%80%E4%BA%BA%E6%9C%AA%E6%BB%BF%E3%80%81%E7%86%B1%E5%B8%B6%E9%9B%A8%E6%9E%97_%E8%80%81%E5%A9%86%E3%80%81%E4%B8%8D%E6%83%B3%E9%95%B7%E5%A4%A7%E3%80%81%E6%B0%B8%E9%81%A0%E9%83%BD%E5%9C%A8_%E5%BD%B1%E7%89%87%E4%BE%86%E6%BA%90%EF%BC%9A%E6%B5%99%E6%B1%9F%E8%A1%9B%E8%A6%96%EF%BC%8F_%E5%BE%AE%E5%8D%9A___SHE_%E9%99%B3%E5%98%89%E6%A8%BA_Ella_%E4%BB%BB%E5%AE%B6%E8%90%B1_Selina_%E7%94%B0%E9%A6%A5%E7%94%84_Hebe___By_%E5%A8%9B%E6%A8%82%E8%98%8B%E6%9E%9C%E6%B4%BE___Facebook.mp4?table=block&id=6537ad71-6776-4b8b-9857-5df048c89520&spaceId=c94c8a9f-d447-4feb-a4ea-f9caa7cf09ec&expirationTimestamp=1797400800000&signature=-IjEnyjRyZFJHuJPcM8kdhTWfZ_xAQ91eMQvBkJFzc0",
+        "videoEmbedUrl": "https://file.notion.com/f/f/c94c8a9f-d447-4feb-a4ea-f9caa7cf09ec/826e57e2-6b61-49ee-a7c6-fb8c8ace6edf/SHE%E7%99%BB%E6%B5%99%E6%B1%9F%E6%98%A5%E6%99%9A%E9%80%A3%E5%94%B15%E9%A6%96%E6%AD%8C___S.H.E._%E7%99%BB%E6%B5%99%E6%B1%9F%E6%98%A5%E6%99%9A%E9%96%8B%E5%94%B1QQ_%E7%9C%9F%E7%9A%84%E6%98%AF%E6%99%82%E4%BB%A3%E7%9A%84%E7%9C%BC%E6%B7%9A_%E4%B8%83%E5%85%AB%E5%B9%B4%E7%B4%9A%E7%94%9F%E8%81%BD%E4%BA%86%E5%BE%88%E6%84%9F%E5%8B%95_....__%E6%AD%8C%E5%96%AE%EF%BC%9A%E6%88%80%E4%BA%BA%E6%9C%AA%E6%BB%BF%E3%80%81%E7%86%B1%E5%B8%B6%E9%9B%A8%E6%9E%97_%E8%80%81%E5%A9%86%E3%80%81%E4%B8%8D%E6%83%B3%E9%95%B7%E5%A4%A7%E3%80%81%E6%B0%B8%E9%81%A0%E9%83%BD%E5%9C%A8_%E5%BD%B1%E7%89%87%E4%BE%86%E6%BA%90%EF%BC%9A%E6%B5%99%E6%B1%9F%E8%A1%9B%E8%A6%96%EF%BC%8F_%E5%BE%AE%E5%8D%9A___SHE_%E9%99%B3%E5%98%89%E6%A8%BA_Ella_%E4%BB%BB%E5%AE%B6%E8%90%B1_Selina_%E7%94%B0%E9%A6%A5%E7%94%84_Hebe___By_%E5%A8%9B%E6%A8%82%E8%98%8B%E6%9E%9C%E6%B4%BE___Facebook.mp4?table=block&id=6537ad71-6776-4b8b-9857-5df048c89520&spaceId=c94c8a9f-d447-4feb-a4ea-f9caa7cf09ec&expirationTimestamp=1797451200000&signature=NAiYhAGW-M6ADk3nXvgpSfJDJy4kFikyAXmIKySsT1E",
         "videoYoutubeId": null,
         "awards": [],
         "isAwarded": false,
@@ -9521,8 +9526,8 @@
         "albumTitle": "縮影",
         "coverOriginalUrl": null,
         "coverImage": "/assets/media/blk-883b5ae339524342.jpg",
-        "videoEmbedUrl": "https://www.youtube.com/embed/sb6tcdWlb_Q?rel=0&origin=https%3A%2F%2Fsonysony.notion.site",
-        "videoYoutubeId": "sb6tcdWlb_Q",
+        "videoEmbedUrl": null,
+        "videoYoutubeId": null,
         "awards": [],
         "isAwarded": false,
         "notes": [],
@@ -9552,7 +9557,8 @@
             "youtubeUrl": "https://www.youtube.com/watch?v=sb6tcdWlb_Q",
             "previewUrl": null,
             "appleMusicUrl": null,
-            "matchSource": "youtube"
+            "matchSource": "youtube",
+            "youtubeTitle": null
           },
           {
             "id": "rel-100-t2",
@@ -20851,9 +20857,8 @@
             "youtubeUrl": "https://www.youtube.com/watch?v=Gj7n9xOyYy8",
             "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/1d/e6/a41de647-7f78-945e-c3c0-c8d217dc19c6/mzaf_12425316990564211091.plus.aac.p.m4a",
             "appleMusicUrl": "https://music.apple.com/tw/album/%E9%A9%AA%E6%AD%8C-2025-remastered/1847898961?i=1847899147&uo=4",
-            "matchSource": "both",
-            "autoExpanded": true,
-            "youtubeTitle": "小虎隊-驪歌"
+            "matchSource": "itunes",
+            "autoExpanded": true
           },
           {
             "id": "rel-244-a11",
@@ -22272,12 +22277,13 @@
             "displayText": "《獨立宣言 (2025 Remastered)》",
             "artist": "蘇有朋",
             "notionHref": null,
-            "youtubeId": null,
-            "youtubeUrl": null,
+            "youtubeId": "2svUDDVQucA",
+            "youtubeUrl": "https://www.youtube.com/watch?v=2svUDDVQucA",
             "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/35/9d/98359d87-0427-b719-a365-262af4d70b4c/mzaf_5268454259585296067.plus.aac.p.m4a",
             "appleMusicUrl": "https://music.apple.com/tw/album/%E7%8D%A8%E7%AB%8B%E5%AE%A3%E8%A8%80-2025-remastered/1847898398?i=1847898925&uo=4",
-            "matchSource": "itunes",
-            "autoExpanded": true
+            "matchSource": "both",
+            "autoExpanded": true,
+            "youtubeTitle": "蘇有朋-獨立宣言"
           },
           {
             "id": "rel-252-a9",
@@ -22758,9 +22764,8 @@
             "youtubeUrl": "https://www.youtube.com/watch?v=7nV2gCVThOI",
             "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/21/0f/55210fd6-224d-480e-1591-5a0d5d67adaf/mzaf_1441698423269887197.plus.aac.p.m4a",
             "appleMusicUrl": "https://music.apple.com/tw/album/%E7%A5%9D%E6%88%91%E7%94%9F%E6%97%A5%E5%BF%AB%E6%A8%82-2025-remastered/1847899509?i=1847899519&uo=4",
-            "matchSource": "both",
-            "autoExpanded": true,
-            "youtubeTitle": "姜育恆 祝我生日快樂🎂漫畫老師歌手黃志誠演唱"
+            "matchSource": "itunes",
+            "autoExpanded": true
           },
           {
             "id": "rel-255-a5",
@@ -28703,8 +28708,8 @@
         {
           "id": "83ed279c-4719-46d2-a408-3338d37642f8",
           "type": "video",
-          "videoSrc": "https://www.youtube.com/embed/lPwkv3w4ZX0?rel=0&origin=https%3A%2F%2Fsonysony.notion.site",
-          "youtubeId": "lPwkv3w4ZX0",
+          "videoSrc": null,
+          "youtubeId": null,
           "caption": ""
         }
       ],
@@ -30375,13 +30380,43 @@
           {
             "bold": true,
             "code": false,
-            "color": null,
+            "color": "var(--c-texPri)",
             "href": null,
             "italic": false,
-            "text": "（⚠️⚠️⚠️ 2026 起暫停現場聽咪，恢復時間未定 ⚠️⚠️⚠️）"
+            "text": "⚠️ 2026 起暫停現場聽咪，恢復時間未定"
           }
         ],
-        "text": "（⚠️⚠️⚠️ 2026 起暫停現場聽咪，恢復時間未定 ⚠️⚠️⚠️）",
+        "text": "⚠️ 2026 起暫停現場聽咪，恢復時間未定",
+        "type": "sub_header"
+      },
+      {
+        "id": "4381afb6-8cbf-80da-ae0c-cb8d8888b37b",
+        "segments": [
+          {
+            "bold": true,
+            "code": false,
+            "color": "var(--c-texPri)",
+            "href": null,
+            "italic": false,
+            "text": "⚠️ 2026 起暫停現場聽咪，恢復時間未定"
+          }
+        ],
+        "text": "⚠️ 2026 起暫停現場聽咪，恢復時間未定",
+        "type": "sub_header"
+      },
+      {
+        "id": "4381afb6-8cbf-80e9-ab8d-d66050045c91",
+        "segments": [
+          {
+            "bold": true,
+            "code": false,
+            "color": "var(--c-texPri)",
+            "href": null,
+            "italic": false,
+            "text": "⚠️ 2026 起暫停現場聽咪，恢復時間未定"
+          }
+        ],
+        "text": "⚠️ 2026 起暫停現場聽咪，恢復時間未定",
         "type": "sub_header"
       },
       {
@@ -30762,18 +30797,18 @@
         "type": "text"
       },
       {
-        "id": "b219c737-b54f-4677-9cbf-a5ad19a6012a",
+        "id": "4381afb6-8cbf-8062-9ba6-d12e71040acc",
         "segments": [
           {
             "bold": true,
             "code": false,
-            "color": null,
+            "color": "var(--c-texPri)",
             "href": null,
             "italic": false,
-            "text": "（⚠️⚠️⚠️ 2026 起暫停現場聽咪，恢復時間未定 ⚠️⚠️⚠️）"
+            "text": "⚠️ 2026 起暫停現場聽咪，恢復時間未定"
           }
         ],
-        "text": "（⚠️⚠️⚠️ 2026 起暫停現場聽咪，恢復時間未定 ⚠️⚠️⚠️）",
+        "text": "⚠️ 2026 起暫停現場聽咪，恢復時間未定",
         "type": "sub_header"
       },
       {
@@ -30825,7 +30860,7 @@
                   {
                     "bold": true,
                     "code": false,
-                    "color": null,
+                    "color": "var(--c-texPri)",
                     "href": null,
                     "italic": false,
                     "text": "（⚠️⚠️⚠️ 2026 起暫停現場聽咪，恢復時間未定 ⚠️⚠️⚠️）"
@@ -31825,7 +31860,7 @@
                     "bold": false,
                     "code": false,
                     "color": "var(--c-bluTexSec)",
-                    "href": "https://alpine-act-80e.notion.site/p/961818c3cfbf4ab3b9820df7c803bd06?pvs=25",
+                    "href": "https://janlinmusic.com/#home",
                     "italic": false,
                     "text": "林正老師"
                   },
@@ -32030,21 +32065,6 @@
         "type": "header"
       },
       {
-        "id": "3756bc58-eadd-421d-a064-bcace1f3b050",
-        "segments": [
-          {
-            "bold": true,
-            "code": false,
-            "color": null,
-            "href": null,
-            "italic": false,
-            "text": "▶︎ Credit 寫法"
-          }
-        ],
-        "text": "▶︎ Credit 寫法",
-        "type": "sub_sub_header"
-      },
-      {
         "id": "022068bd-0275-4ec7-adf0-ea30a15d8c33",
         "segments": [
           {
@@ -32123,30 +32143,35 @@
         "type": "sub_sub_header"
       },
       {
-        "id": "3ac1afb6-8cbf-8024-8037-d13af00e2d81",
+        "bookmark": {
+          "description": "林正 Jan Lin：音樂製作 / 配唱錄音 / Vocal Edit / 合聲編寫。",
+          "href": "https://janlinmusic.com/#home",
+          "title": "林正 Jan Lin｜音樂製作 / 配唱錄音 / Vocal Edit / 合聲編寫"
+        },
+        "id": "4381afb6-8cbf-80d0-b51f-fcbdf38356ad",
         "segments": [
           {
             "bold": false,
             "code": false,
-            "color": null,
-            "href": "https://alpine-act-80e.notion.site/p/961818c3cfbf4ab3b9820df7c803bd06?pvs=24",
+            "color": "var(--c-texPri)",
+            "href": "https://janlinmusic.com/#home",
             "italic": false,
-            "text": "🎙️配唱製作／合聲編寫／人聲後製編輯"
+            "text": "林正 Jan Lin｜音樂製作 / 配唱錄音 / Vocal Edit / 合聲編寫林正 Jan Lin：音樂製作 / 配唱錄音 / Vocal Edit / 合聲編寫。"
           },
           {
             "bold": false,
             "code": false,
-            "color": null,
-            "href": null,
+            "color": "var(--c-texSec)",
+            "href": "https://janlinmusic.com/#home",
             "italic": false,
-            "text": " "
+            "text": "https://janlinmusic.com/#home"
           }
         ],
-        "text": "🎙️配唱製作／合聲編寫／人聲後製編輯",
-        "type": "text"
+        "text": "林正 Jan Lin｜音樂製作 / 配唱錄音 / Vocal Edit / 合聲編寫林正 Jan Lin：音樂製作 / 配唱錄音 / Vocal Edit / 合聲編寫。https://janlinmusic.com/#home",
+        "type": "bookmark"
       },
       {
-        "id": "3b91afb6-8cbf-8021-9f12-f04ff6939838",
+        "id": "4381afb6-8cbf-80f4-a3ac-d0a126165f83",
         "segments": [],
         "text": "",
         "type": "text"
@@ -33543,27 +33568,32 @@
         "type": "sub_sub_header"
       },
       {
-        "id": "1531afb6-8cbf-8055-8fcc-e8e3feab19b0",
+        "bookmark": {
+          "description": "林正 Jan Lin：音樂製作 / 配唱錄音 / Vocal Edit / 合聲編寫。",
+          "href": "https://janlinmusic.com/#home",
+          "title": "林正 Jan Lin｜音樂製作 / 配唱錄音 / Vocal Edit / 合聲編寫"
+        },
+        "id": "4381afb6-8cbf-803c-9f6b-dd3a96ecdbcf",
         "segments": [
           {
             "bold": false,
             "code": false,
-            "color": null,
-            "href": "https://alpine-act-80e.notion.site/p/961818c3cfbf4ab3b9820df7c803bd06?pvs=24",
+            "color": "var(--c-texPri)",
+            "href": "https://janlinmusic.com/#home",
             "italic": false,
-            "text": "🎙️配唱製作／合聲編寫／人聲後製編輯"
+            "text": "林正 Jan Lin｜音樂製作 / 配唱錄音 / Vocal Edit / 合聲編寫林正 Jan Lin：音樂製作 / 配唱錄音 / Vocal Edit / 合聲編寫。"
           },
           {
             "bold": false,
             "code": false,
-            "color": null,
-            "href": null,
+            "color": "var(--c-texSec)",
+            "href": "https://janlinmusic.com/#home",
             "italic": false,
-            "text": " "
+            "text": "https://janlinmusic.com/#home"
           }
         ],
-        "text": "🎙️配唱製作／合聲編寫／人聲後製編輯",
-        "type": "text"
+        "text": "林正 Jan Lin｜音樂製作 / 配唱錄音 / Vocal Edit / 合聲編寫林正 Jan Lin：音樂製作 / 配唱錄音 / Vocal Edit / 合聲編寫。https://janlinmusic.com/#home",
+        "type": "bookmark"
       },
       {
         "id": "3ac1afb6-8cbf-806a-8023-fc3629db05d8",
