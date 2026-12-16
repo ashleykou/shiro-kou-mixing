@@ -132,6 +132,42 @@ export function renderFooter(meta, { showHeroNote = false } = {}) {
   `;
 }
 
+export function renderBookmarkCard(bm, { compact = false } = {}) {
+  if (!bm || !bm.href) return "";
+  const href = bm.href;
+  const title = bm.title || href;
+  const desc = bm.description && bm.description.trim() !== href.trim() ? bm.description.trim() : "";
+  const img = bm.image || "";
+  const fav = bm.favicon || "";
+  const isRich = Boolean(img);
+  const cls = ["bookmark-card", isRich ? "bookmark-card--rich" : "", compact ? "bookmark-card--compact" : ""]
+    .filter(Boolean)
+    .join(" ");
+
+  return `
+    <a class="${cls}" href="${escHtml(href)}" target="_blank" rel="noopener">
+      ${
+        isRich
+          ? `<div class="bookmark-thumb"><img src="${escHtml(img)}" alt="${escHtml(title)}" loading="lazy" /></div>`
+          : ""
+      }
+      <div class="bookmark-body">
+        ${
+          fav
+            ? `<div class="bookmark-favicon-wrap"><img class="bookmark-favicon" src="${escHtml(fav)}" alt="" loading="lazy" /></div>`
+            : ""
+        }
+        <div class="bookmark-title">${escHtml(title)}</div>
+        ${desc ? `<div class="bookmark-desc">${escHtml(desc)}</div>` : ""}
+        <div class="bookmark-url-row">
+          <span class="bookmark-url">${escHtml(href)}</span>
+          <span class="bookmark-ext" aria-hidden="true">↗</span>
+        </div>
+      </div>
+    </a>
+  `;
+}
+
 export function renderRichSegments(segments, fallbackText = "") {
   if (!segments || !segments.length) return escHtml(fallbackText);
   return segments

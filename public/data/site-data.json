@@ -390,7 +390,9 @@
         "bookmark": {
           "description": "林正 Jan Lin：音樂製作 / 配唱錄音 / Vocal Edit / 合聲編寫。",
           "href": "https://janlinmusic.com/#home",
-          "title": "林正 Jan Lin｜音樂製作 / 配唱錄音 / Vocal Edit / 合聲編寫"
+          "title": "林正 Jan Lin｜音樂製作 / 配唱錄音 / Vocal Edit / 合聲編寫",
+          "image": "/assets/media/bm-29458062d892.jpg",
+          "favicon": "/assets/media/bmfav-29458062d892.png"
         },
         "id": "4381afb6-8cbf-806b-866e-d185a4644bb7",
         "segments": [
@@ -517,7 +519,8 @@
         "bookmark": {
           "description": "Created with Gemini",
           "href": "https://share.gemini.google/Wbz8JSOlffDp",
-          "title": "Gemini - direct access to Google AI"
+          "title": "Gemini - direct access to Google AI",
+          "favicon": "/assets/media/bmfav-92009608f357.png"
         },
         "id": "3ac1afb6-8cbf-8093-ba0a-d9b4d8028c50",
         "segments": [
@@ -15422,7 +15425,7 @@
         "artist": "A'N'D",
         "albumTitle": "偷偷",
         "coverOriginalUrl": null,
-        "coverImage": null,
+        "coverImage": "/assets/media/blk-386bd9f352b540d1.jpg",
         "videoEmbedUrl": null,
         "videoYoutubeId": null,
         "awards": [],
@@ -22281,9 +22284,8 @@
             "youtubeUrl": "https://www.youtube.com/watch?v=2svUDDVQucA",
             "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/35/9d/98359d87-0427-b719-a365-262af4d70b4c/mzaf_5268454259585296067.plus.aac.p.m4a",
             "appleMusicUrl": "https://music.apple.com/tw/album/%E7%8D%A8%E7%AB%8B%E5%AE%A3%E8%A8%80-2025-remastered/1847898398?i=1847898925&uo=4",
-            "matchSource": "both",
-            "autoExpanded": true,
-            "youtubeTitle": "蘇有朋-獨立宣言"
+            "matchSource": "itunes",
+            "autoExpanded": true
           },
           {
             "id": "rel-252-a9",
@@ -30996,7 +30998,9 @@
         "bookmark": {
           "description": "The makers of LISTENTO, OMNIBUS, INJECT and Binaural Renderer for Apple Music, connecting audio professionals, systems and devices across the world. Simplifying audio workflows with tools designed by pros, used by the best, and available to all.",
           "href": "https://audiomovers.com/",
-          "title": "Audiomovers | Remote, Real Time Music Collaboration Tools"
+          "title": "Audiomovers | Remote, Real Time Music Collaboration Tools",
+          "image": "/assets/media/bm-c32000c3abd5.png",
+          "favicon": "/assets/media/bmfav-c32000c3abd5.png"
         },
         "id": "4371afb6-8cbf-80f5-b278-f18266ae8795",
         "segments": [
@@ -31101,7 +31105,9 @@
         "bookmark": {
           "description": "Collaborate with your clients / band members. HD audio streaming, versioning, commenting in one plugin or app.",
           "href": "https://mixup.audio/en",
-          "title": "Mixup.audio | Pro Audio Collaboration Tool"
+          "title": "Mixup.audio | Pro Audio Collaboration Tool",
+          "image": "/assets/media/bm-e69174fa671c.jpg",
+          "favicon": "/assets/media/bmfav-e69174fa671c.png"
         },
         "id": "9650a855-6620-4bfa-aeb2-c8223b2e80fd",
         "segments": [
@@ -32146,7 +32152,9 @@
         "bookmark": {
           "description": "林正 Jan Lin：音樂製作 / 配唱錄音 / Vocal Edit / 合聲編寫。",
           "href": "https://janlinmusic.com/#home",
-          "title": "林正 Jan Lin｜音樂製作 / 配唱錄音 / Vocal Edit / 合聲編寫"
+          "title": "林正 Jan Lin｜音樂製作 / 配唱錄音 / Vocal Edit / 合聲編寫",
+          "image": "/assets/media/bm-29458062d892.jpg",
+          "favicon": "/assets/media/bmfav-29458062d892.png"
         },
         "id": "4381afb6-8cbf-80d0-b51f-fcbdf38356ad",
         "segments": [
@@ -32273,7 +32281,8 @@
         "bookmark": {
           "description": "Created with Gemini",
           "href": "https://share.gemini.google/Wbz8JSOlffDp",
-          "title": "Gemini - direct access to Google AI"
+          "title": "Gemini - direct access to Google AI",
+          "favicon": "/assets/media/bmfav-92009608f357.png"
         },
         "id": "3ac1afb6-8cbf-806b-927b-cb5a480f9275",
         "segments": [
@@ -33571,7 +33580,9 @@
         "bookmark": {
           "description": "林正 Jan Lin：音樂製作 / 配唱錄音 / Vocal Edit / 合聲編寫。",
           "href": "https://janlinmusic.com/#home",
-          "title": "林正 Jan Lin｜音樂製作 / 配唱錄音 / Vocal Edit / 合聲編寫"
+          "title": "林正 Jan Lin｜音樂製作 / 配唱錄音 / Vocal Edit / 合聲編寫",
+          "image": "/assets/media/bm-29458062d892.jpg",
+          "favicon": "/assets/media/bmfav-29458062d892.png"
         },
         "id": "4381afb6-8cbf-803c-9f6b-dd3a96ecdbcf",
         "segments": [
@@ -33698,7 +33709,8 @@
         "bookmark": {
           "description": "Created with Gemini",
           "href": "https://share.gemini.google/Wbz8JSOlffDp",
-          "title": "Gemini - direct access to Google AI"
+          "title": "Gemini - direct access to Google AI",
+          "favicon": "/assets/media/bmfav-92009608f357.png"
         },
         "id": "3ac1afb6-8cbf-803d-af6d-c512936101d0",
         "segments": [

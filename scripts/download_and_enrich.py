@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import concurrent.futures
 import hashlib
+from html.parser import HTMLParser
 import json
 import mimetypes
 import re
@@ -49,30 +50,45 @@ def ext_from_ctype_or_url(ctype: str, url: str) -> str:
         "image/png": ".png",
         "image/webp": ".webp",
         "image/gif": ".gif",
+        "image/svg+xml": ".svg",
+        "image/x-icon": ".ico",
+        "image/vnd.microsoft.icon": ".ico",
     }
     if ct in mapping:
         return mapping[ct]
-    low = url.lower()
-    for ext in (".jpg", ".jpeg", ".png", ".webp", ".gif"):
-        if ext in low:
+    low = url.lower().split("?", 1)[0]
+    for ext in (".jpg", ".jpeg", ".png", ".webp", ".gif", ".svg", ".ico"):
+        if low.endswith(ext):
             return ".jpg" if ext == ".jpeg" else ext
     return ".jpg"
 
 
-def download_image(url: str, slug: str) -> str | None:
+def is_valid_image_bytes(raw: bytes, ctype: str) -> bool:
+    if not raw or len(raw) < 64:
+        return False
+    ct = (ctype or "").split(";")[0].strip().lower()
+    if ct.startswith("text/html") or ct.startswith("application/json"):
+        return False
+    head = raw[:64].lstrip()
+    if head.lower().startswith((b"<!doctype html", b"<html")):
+        return False
+    return True
+
+
+def download_image(url: str, slug: str, min_bytes: int = 200) -> str | None:
     if not url:
         return None
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     # Check if already downloaded with any common image ext
-    for ext in (".jpg", ".png", ".webp", ".gif"):
+    for ext in (".jpg", ".png", ".webp", ".gif", ".svg", ".ico"):
         existing = ASSETS_DIR / f"{slug}{ext}"
-        if existing.exists() and existing.stat().st_size > 200:
+        if existing.exists() and existing.stat().st_size >= min_bytes:
             return f"/assets/media/{slug}{ext}"
 
     for attempt in range(3):
         try:
             raw, ctype = http_get(url, timeout=20)
-            if len(raw) < 200:
+            if len(raw) < min_bytes or not is_valid_image_bytes(raw, ctype):
                 continue
             ext = ext_from_ctype_or_url(ctype, url)
             out_file = ASSETS_DIR / f"{slug}{ext}"
@@ -81,6 +97,104 @@ def download_image(url: str, slug: str) -> str | None:
         except Exception:
             time.sleep(0.6 * (attempt + 1))
     return None
+
+
+class _OGParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.meta: dict[str, str] = {}
+        self.icons: list[tuple[int, str]] = []
+        self._in_title = False
+        self.title_parts: list[str] = []
+
+    def handle_starttag(self, tag, attrs):
+        t = tag.lower()
+        ad = {k.lower(): (v or "").strip() for k, v in attrs if k}
+        if t == "title":
+            self._in_title = True
+        elif t == "meta":
+            key = (ad.get("property") or ad.get("name") or "").lower()
+            val = ad.get("content") or ""
+            if key and val and key not in self.meta:
+                self.meta[key] = val
+        elif t == "link":
+            rel = (ad.get("rel") or "").lower()
+            href = ad.get("href") or ""
+            if href and "icon" in rel:
+                prio = 3 if "apple-touch-icon" in rel else (2 if "icon" in rel else 1)
+                self.icons.append((prio, href))
+
+    def handle_endtag(self, tag):
+        if tag.lower() == "title":
+            self._in_title = False
+
+    def handle_data(self, data):
+        if self._in_title:
+            self.title_parts.append(data)
+
+
+def fetch_bookmark_og(url: str) -> dict:
+    """Fetch Open Graph title, description, image, and favicon for a bookmark URL."""
+    res = {"title": None, "description": None, "imageUrl": None, "faviconUrl": None}
+    if not url or not url.startswith("http"):
+        return res
+    try:
+        req = urllib.request.Request(
+            url,
+            headers={
+                "User-Agent": UA,
+                "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+                "Accept-Language": "zh-TW,zh;q=0.9,en;q=0.8",
+            },
+        )
+        with urllib.request.urlopen(req, timeout=14) as resp:
+            final_url = resp.geturl() or url
+            ctype = (resp.headers.get("Content-Type") or "").lower()
+            if "html" not in ctype and "xml" not in ctype:
+                return res
+            raw = resp.read(512 * 1024)
+            html = raw.decode("utf-8", errors="replace")
+    except Exception:
+        return res
+
+    p = _OGParser()
+    try:
+        p.feed(html)
+    except Exception:
+        pass
+
+    title = (
+        p.meta.get("og:title")
+        or p.meta.get("twitter:title")
+        or "".join(p.title_parts).strip()
+        or None
+    )
+    desc = (
+        p.meta.get("og:description")
+        or p.meta.get("twitter:description")
+        or p.meta.get("description")
+        or None
+    )
+    img_raw = (
+        p.meta.get("og:image:secure_url")
+        or p.meta.get("og:image")
+        or p.meta.get("twitter:image")
+        or p.meta.get("twitter:image:src")
+    )
+    img_url = urllib.parse.urljoin(final_url, img_raw) if img_raw else None
+
+    fav_url = None
+    if p.icons:
+        p.icons.sort(key=lambda x: x[0], reverse=True)
+        fav_url = urllib.parse.urljoin(final_url, p.icons[0][1])
+    else:
+        fav_url = urllib.parse.urljoin(final_url, "/favicon.ico")
+
+    res["title"] = title
+    res["description"] = desc
+    res["imageUrl"] = img_url
+    res["faviconUrl"] = fav_url
+    return res
 
 
 def norm_str(s: str) -> str:
@@ -502,6 +616,67 @@ def main():
             for slug, url, local, setter in ex.map(run_img, fallback_cover_tasks):
                 if local:
                     setter(local)
+
+    # 3.5 Enrich all Notion bookmark blocks with Open Graph thumbnail, favicon, title & description
+    bookmark_nodes: list[dict] = []
+
+    def collect_bookmarks(obj):
+        if isinstance(obj, dict):
+            if obj.get("type") == "bookmark" and isinstance(obj.get("bookmark"), dict):
+                if obj["bookmark"].get("href"):
+                    bookmark_nodes.append(obj["bookmark"])
+            for v in obj.values():
+                collect_bookmarks(v)
+        elif isinstance(obj, list):
+            for x in obj:
+                collect_bookmarks(x)
+
+    collect_bookmarks(data)
+    unique_bm_urls = list(dict.fromkeys(bm["href"] for bm in bookmark_nodes))
+    if unique_bm_urls:
+        print(f"Enriching {len(unique_bm_urls)} unique bookmark previews (OG thumbnail & favicon)...")
+        bm_dirty = False
+        for bm_url in unique_bm_urls:
+            bkey = f"bm::{bm_url}"
+            meta = cache.get(bkey)
+            if not meta:
+                og = fetch_bookmark_og(bm_url)
+                h = hashlib.sha1(bm_url.encode("utf-8")).hexdigest()[:12]
+                local_img = download_image(og.get("imageUrl"), f"bm-{h}", min_bytes=500) if og.get("imageUrl") else None
+                local_fav = download_image(og.get("faviconUrl"), f"bmfav-{h}", min_bytes=64) if og.get("faviconUrl") else None
+                meta = {
+                    "title": og.get("title"),
+                    "description": og.get("description"),
+                    "image": local_img,
+                    "favicon": local_fav,
+                    "imageUrl": og.get("imageUrl"),
+                    "faviconUrl": og.get("faviconUrl"),
+                }
+                cache[bkey] = meta
+                bm_dirty = True
+            else:
+                # Re-ensure cached local files exist on disk if imageUrl/faviconUrl present
+                h = hashlib.sha1(bm_url.encode("utf-8")).hexdigest()[:12]
+                if meta.get("imageUrl") and not meta.get("image"):
+                    meta["image"] = download_image(meta["imageUrl"], f"bm-{h}", min_bytes=500)
+                    bm_dirty = True
+                if meta.get("faviconUrl") and not meta.get("favicon"):
+                    meta["favicon"] = download_image(meta["faviconUrl"], f"bmfav-{h}", min_bytes=64)
+                    bm_dirty = True
+
+        if bm_dirty:
+            CACHE_PATH.write_text(json.dumps(cache, ensure_ascii=False, indent=2), encoding="utf-8")
+
+        for bm in bookmark_nodes:
+            meta = cache.get(f"bm::{bm['href']}") or {}
+            if meta.get("title") and (not bm.get("title") or bm["title"].startswith("http")):
+                bm["title"] = meta["title"]
+            if meta.get("description") and not bm.get("description"):
+                bm["description"] = meta["description"]
+            if meta.get("image"):
+                bm["image"] = meta["image"]
+            if meta.get("favicon"):
+                bm["favicon"] = meta["favicon"]
 
     # 4. Write final site-data.json and detailed enrichment report
     OUT_DATA_PATH.parent.mkdir(parents=True, exist_ok=True)

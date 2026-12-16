@@ -5017,5 +5017,53 @@
   "t::楊肅浩::皇民戰士大軍伕": {
     "itunes": null,
     "youtube": null
+  },
+  "bm::https://janlinmusic.com/#home": {
+    "title": "林正 Jan Lin｜音樂製作 / 配唱錄音 / Vocal Edit / 合聲編寫",
+    "description": "林正 Jan Lin：音樂製作 / 配唱錄音 / Vocal Edit / 合聲編寫。精選作品牆與 2012 年至今的完整作品紀錄。",
+    "image": "/assets/media/bm-29458062d892.jpg",
+    "favicon": "/assets/media/bmfav-29458062d892.png",
+    "imageUrl": "https://janlinmusic.com/assets/cover-shuxuejia.jpg",
+    "faviconUrl": "https://janlinmusic.com/assets/apple-touch-icon.png"
+  },
+  "bm::https://ashleykou.github.io/Music-Publishing-Links/": {
+    "title": "音樂串流平台多合一連結",
+    "description": null,
+    "image": null,
+    "favicon": null,
+    "imageUrl": null,
+    "faviconUrl": "https://ashleykou.github.io/favicon.ico"
+  },
+  "bm::https://share.gemini.google/Wbz8JSOlffDp": {
+    "title": null,
+    "description": null,
+    "image": null,
+    "favicon": "/assets/media/bmfav-92009608f357.png",
+    "imageUrl": null,
+    "faviconUrl": "https://www.gstatic.com/lamda/images/gemini_sparkle_4g_512_lt_f94943af3be039176192d.png"
+  },
+  "bm::https://ott-plus-ending-fairy.rationallyre128.chatgpt.site/": {
+    "title": "OTT Plus | Ending Fairy Audio Engineering",
+    "description": "OTT Plus 是 Ending Fairy Audio Engineering 的雙向多頻段壓縮器。免費下載 macOS Apple Silicon VST3 與 AU。",
+    "image": null,
+    "favicon": null,
+    "imageUrl": null,
+    "faviconUrl": "https://ott-plus-ending-fairy.rationallyre128.chatgpt.site/favicon.ico"
+  },
+  "bm::https://audiomovers.com/": {
+    "title": "Audiomovers | Remote, Real Time Music Collaboration Tools",
+    "description": "The makers of LISTENTO, OMNIBUS, INJECT and Binaural Renderer for Apple Music, connecting audio professionals, systems and devices across the world. Simplifying audio workflows with tools designed by pros, used by the best, and available to all.",
+    "image": "/assets/media/bm-c32000c3abd5.png",
+    "favicon": "/assets/media/bmfav-c32000c3abd5.png",
+    "imageUrl": "https://audiomovers.com/content/uploads/2023/08/HOMEPAGE-PREVIEW-1024x576.png",
+    "faviconUrl": "https://audiomovers.com/content/uploads/2021/11/cropped-AM_Symbol-32x32.png"
+  },
+  "bm::https://mixup.audio/en": {
+    "title": "Mixup.media | Pro Audio Collaboration Tool",
+    "description": "Store, share and review music and video with your team and clients: HD audio, 4K video, timestamped comments, level matching, DAW plugin and mobile apps.",
+    "image": "/assets/media/bm-e69174fa671c.jpg",
+    "favicon": "/assets/media/bmfav-e69174fa671c.png",
+    "imageUrl": "https://mixup.media/images/mixup_media_og_thumb.jpg",
+    "faviconUrl": "https://mixup.media/images/favicon.png"
   }
 }

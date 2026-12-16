@@ -3,7 +3,7 @@
  * Supports full-width alternating Obsidian / Charcoal / Sterling Sound Gold bands.
  */
 
-import { escHtml, renderRichSegments } from "./common.js";
+import { escHtml, renderBookmarkCard, renderRichSegments } from "./common.js";
 import { ICONS } from "./icons.js";
 
 const BANNER_META = {
@@ -173,17 +173,7 @@ export function renderNotionBlocks(blocks) {
     }
 
     if (t === "bookmark" && b.bookmark) {
-      const bm = b.bookmark;
-      parts.push(`
-        <a class="bookmark-card" href="${escHtml(bm.href)}" target="_blank" rel="noopener">
-          <div>
-            <div class="bookmark-title">${escHtml(bm.title || bm.href)}</div>
-            ${bm.description ? `<div class="bookmark-desc">${escHtml(bm.description)}</div>` : ""}
-            <div class="bookmark-url">${escHtml(bm.href)}</div>
-          </div>
-          <span style="color:var(--gold);font-size:16px;">↗</span>
-        </a>
-      `);
+      parts.push(renderBookmarkCard(b.bookmark));
       continue;
     }
 

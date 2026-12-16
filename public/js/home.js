@@ -6,6 +6,7 @@ import {
   copyText,
   escHtml,
   loadSiteData,
+  renderBookmarkCard,
   renderFooter,
   renderHeader,
 } from "./common.js";
@@ -268,17 +269,30 @@ async function initHome() {
       (b) => b.type === "image" && (b.image?.src || "").includes("OTT_Plus")
     );
     const ytBlocks = blocks.filter((b) => b.type === "video" && b.video?.src);
-    // Dynamically pick up the latest bookmark / link under 林正老師 from Notion
-    const linHeadingIdx = blocks.findIndex((b) => (b.text || "").includes("林正老師"));
-    const linLinkBlock =
-      linHeadingIdx >= 0
-        ? blocks.slice(linHeadingIdx + 1, linHeadingIdx + 4).find((b) => b.bookmark?.href || b.href)
-        : null;
-    const linHref = linLinkBlock?.bookmark?.href || linLinkBlock?.href || "https://janlinmusic.com/#home";
-    const linTitle =
-      linLinkBlock?.bookmark?.title && linLinkBlock.bookmark.title !== linHref
-        ? linLinkBlock.bookmark.title
-        : "林正 Jan Lin｜音樂製作 / 配唱錄音 / Vocal Edit / 合聲編寫";
+    // Dynamically pick up the latest Notion bookmarks (with OG thumbnails & favicons)
+    const findBookmarkAfter = (keyword, fallback) => {
+      const idx = blocks.findIndex((b) => (b.text || "").includes(keyword));
+      const found =
+        idx >= 0
+          ? blocks.slice(idx + 1, idx + 5).find((b) => b.type === "bookmark" && b.bookmark?.href)
+          : null;
+      return found?.bookmark || fallback;
+    };
+    const linBm = findBookmarkAfter("林正老師", {
+      href: "https://janlinmusic.com/#home",
+      title: "林正 Jan Lin｜音樂製作 / 配唱錄音 / Vocal Edit / 合聲編寫",
+      description: "林正 Jan Lin：音樂製作 / 配唱錄音 / Vocal Edit / 合聲編寫。",
+    });
+    const linkToolBm = findBookmarkAfter("Link 整合器", {
+      href: "https://ashleykou.github.io/Music-Publishing-Links/",
+      title: "音樂串流平台多合一連結",
+      description: "",
+    });
+    const isrcBm = findBookmarkAfter("ISRC", {
+      href: "https://share.gemini.google/Wbz8JSOlffDp",
+      title: "如何申請 ISRC Code 完整教學",
+      description: "",
+    });
 
     otherEl.innerHTML = `
       <!-- 1. Credit 寫法 (Merged into one single clean copy block) -->
@@ -319,13 +333,7 @@ async function initHome() {
       <!-- 3. 音樂串流平台 Link 整合器 -->
       <div class="resource-card">
         <h3><span class="tri">▶︎</span> 音樂串流平台 Link 整合器</h3>
-        <a class="bookmark-card" href="https://ashleykou.github.io/Music-Publishing-Links/" target="_blank" rel="noopener">
-          <div>
-            <div class="bookmark-title">音樂串流平台多合一連結</div>
-            <div class="bookmark-url">https://ashleykou.github.io/Music-Publishing-Links/</div>
-          </div>
-          <span style="color:var(--gold);">↗</span>
-        </a>
+        ${renderBookmarkCard(linkToolBm, { compact: true })}
         ${
           linkImg?.image?.localSrc
             ? `<div style="font-size:12px;color:var(--text-muted);">（↓ 範例）</div>
@@ -340,22 +348,10 @@ async function initHome() {
       <div class="resource-card">
         <h3><span class="tri">▶︎</span> 合作夥伴與實用資源</h3>
         <div style="font-size:12px;color:var(--gold);letter-spacing:0.06em;margin-top:4px;">▶︎ 林正老師（人聲專門技師）</div>
-        <a class="bookmark-card" href="${escHtml(linHref)}" target="_blank" rel="noopener">
-          <div>
-            <div class="bookmark-title">🎙️ ${escHtml(linTitle)}</div>
-            <div class="bookmark-url">${escHtml(linHref)}</div>
-          </div>
-          <span style="color:var(--gold);">↗</span>
-        </a>
+        ${renderBookmarkCard(linBm, { compact: true })}
 
         <div style="font-size:12px;color:var(--gold);letter-spacing:0.06em;margin-top:6px;">▶︎ 如何申請 ISRC Code</div>
-        <a class="bookmark-card" href="https://share.gemini.google/Wbz8JSOlffDp" target="_blank" rel="noopener">
-          <div>
-            <div class="bookmark-title">如何申請 ISRC Code 完整教學</div>
-            <div class="bookmark-url">https://share.gemini.google/Wbz8JSOlffDp</div>
-          </div>
-          <span style="color:var(--gold);">↗</span>
-        </a>
+        ${renderBookmarkCard(isrcBm, { compact: true })}
 
         <div style="font-size:12px;color:var(--gold);letter-spacing:0.06em;margin-top:6px;">▶︎ 錄音器材歷史與技術筆記</div>
         <a class="bookmark-card" href="/gear">
