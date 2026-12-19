@@ -2596,7 +2596,9 @@
         "artist": "小虎隊",
         "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/13/8b/99138b71-fe46-3f65-4421-334037890f5d/mzaf_7651778534708467977.plus.aac.p.m4a",
         "appleMusicUrl": "https://music.apple.com/tw/album/%E4%BB%8A%E5%A4%A9%E7%9C%8B%E6%88%91-2025-remastered/1847895760?i=1847895982&uo=4",
-        "trackNumber": 6
+        "trackNumber": 6,
+        "youtubeId": "_bMcb9sTopg",
+        "youtubeUrl": "https://www.youtube.com/watch?v=_bMcb9sTopg"
       },
       {
         "title": "我的愛正年輕 (2025 Remastered)",
@@ -2630,7 +2632,9 @@
         "artist": "小虎隊",
         "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/2d/70/1b2d7051-97b4-b850-bacb-093a9ad3c8a1/mzaf_1321522099993986753.plus.aac.p.m4a",
         "appleMusicUrl": "https://music.apple.com/tw/album/%E4%BB%8A%E5%A4%A9%E7%9C%8B%E6%88%91-%E4%BC%B4%E5%94%B1%E6%9B%B2-2025-remastered/1847895760?i=1847895995&uo=4",
-        "trackNumber": 10
+        "trackNumber": 10,
+        "youtubeId": "_bMcb9sTopg",
+        "youtubeUrl": "https://www.youtube.com/watch?v=_bMcb9sTopg"
       }
     ]
   }
