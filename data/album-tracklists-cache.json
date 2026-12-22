@@ -397,7 +397,9 @@
         "artist": "小虎隊",
         "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/e2/5d/13e25ded-9cc6-5646-5dd0-92bfc5d53d8e/mzaf_5775936117964729085.plus.aac.p.m4a",
         "appleMusicUrl": "https://music.apple.com/tw/album/%E6%88%91%E7%9A%84%E7%85%A9%E6%83%B1-2025-remastered/1847895996?i=1847896007&uo=4",
-        "trackNumber": 5
+        "trackNumber": 5,
+        "youtubeId": "d4hKCEYBSpo",
+        "youtubeUrl": "https://www.youtube.com/watch?v=d4hKCEYBSpo"
       },
       {
         "title": "年輕的英雄 (2025 Remastered)",
@@ -1723,7 +1725,9 @@
         "artist": "吳奇隆",
         "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/48/ca/d948ca7f-b7c8-a40d-ec72-9c96bf5d0cc6/mzaf_10630865911491909942.plus.aac.p.m4a",
         "appleMusicUrl": "https://music.apple.com/tw/album/%E6%80%9D%E5%BF%B5%E5%B0%B1%E5%83%8F%E4%B8%80%E6%A2%9D%E6%B2%B3-2025-remastered/1847896140?i=1847896358&uo=4",
-        "trackNumber": 9
+        "trackNumber": 9,
+        "youtubeId": "zZJ9iwYzxUc",
+        "youtubeUrl": "https://www.youtube.com/watch?v=zZJ9iwYzxUc"
       },
       {
         "title": "追風少年 (演奏版 2025 Remastered)",
